@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlowSync - Modern Workflow Platform</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @keyframes gradientShift {
+            0%, 100% { transform: scale(1) rotate(0deg); }
+            50% { transform: scale(1.2) rotate(5deg); }
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .gradient-bg {
+            animation: gradientShift 15s ease infinite;
+        }
+        
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease;
+        }
+        
+        .fade-in-up-delay-1 {
+            animation: fadeInUp 0.8s ease 0.2s both;
+        }
+        
+        .fade-in-up-delay-2 {
+            animation: fadeInUp 0.8s ease 0.4s both;
+        }
+        
+        .float-1 {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        .float-2 {
+            animation: float 6s ease-in-out infinite 1s;
+        }
+        
+        .float-3 {
+            animation: float 6s ease-in-out infinite 2s;
+        }
+    </style>
+</head>
+<body class="bg-gray-950 text-white overflow-x-hidden">
+    <!-- Animated gradient background -->
+    <div class="gradient-bg fixed w-full h-full -z-10 bg-gradient-to-br from-indigo-500 via-purple-600 to-pink-400 opacity-10"></div>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full top-0 z-50 bg-gray-950/80 backdrop-blur-lg border-b border-white/10">
+        <div class="flex justify-between items-center px-6 lg:px-20 py-6">
+            <div class="text-2xl font-bold bg-gradient-to-r from-indigo-500 to-purple-600 bg-clip-text text-transparent">
+                FlowSync
+            </div>
+            <ul class="hidden md:flex gap-8 text-white/80 font-medium">
+                <li><a href="#features" class="hover:text-white transition-colors">Features</a></li>
+                <li><a href="#pricing" class="hover:text-white transition-colors">Pricing</a></li>
+                <li><a href="#about" class="hover:text-white transition-colors">About</a></li>
+                <li><a href="#contact" class="hover:text-white transition-colors">Contact</a></li>
+            </ul>
+            <div class="flex gap-4">
+                <a href="#" class="px-6 py-3 rounded-lg border border-white/20 hover:bg-white/10 hover:border-white/30 transition-all font-semibold">
+                    Sign In
+                </a>
+                <a href="#" class="px-6 py-3 rounded-lg bg-gradient-to-r from-indigo-500 to-purple-600 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-indigo-500/50 transition-all font-semibold">
+                    Get Started
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-40 pb-20 px-6 lg:px-20 text-center">
+        <!-- Floating cards -->
+        <div class="float-1 absolute top-1/4 left-[10%] bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl p-6 hidden lg:block">
+            <div class="text-4xl">⚡</div>
+        </div>
+        <div class="float-2 absolute top-1/3 right-[10%] bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl p-6 hidden lg:block">
+            <div class="text-4xl">🚀</div>
+        </div>
+        <div class="float-3 absolute bottom-1/4 left-[15%] bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl p-6 hidden lg:block">
+            <div class="text-4xl">✨</div>
+        </div>
+
+        <h1 class="fade-in-up text-5xl lg:text-7xl font-bold leading-tight mb-6 bg-gradient-to-r from-white to-indigo-500 bg-clip-text text-transparent">
+            Transform Your Workflow<br>With Modern Tools
+        </h1>
+        <p class="fade-in-up-delay-1 text-xl lg:text-2xl text-white/70 max-w-2xl mx-auto mb-10">
+            Streamline your team's productivity with intelligent automation, seamless collaboration, and powerful analytics all in one platform.
+        </p>
+        <div class="fade-in-up-delay-2 flex flex-col sm:flex-row gap-4 justify-center">
+            <a href="#" class="px-10 py-4 text-lg rounded-lg bg-gradient-to-r from-indigo-500 to-purple-600 hover:-translate-y-0.5 hover:shadow-xl hover:shadow-indigo-500/60 transition-all font-semibold">
+                Start Free Trial
+            </a>
+            <a href="#" class="px-10 py-4 text-lg rounded-lg border border-white/20 hover:bg-white/10 hover:border-white/30 transition-all font-semibold">
+                Watch Demo
+            </a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 px-6 lg:px-20 max-w-7xl mx-auto">
+        <h2 class="text-4xl lg:text-5xl font-bold text-center mb-12 bg-gradient-to-r from-white to-indigo-500 bg-clip-text text-transparent">
+            Powerful Features for Modern Teams
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl p-8 hover:-translate-y-2 hover:border-indigo-500/50 hover:shadow-xl hover:shadow-indigo-500/30 transition-all cursor-pointer">
+                <div class="w-16 h-16 bg-gradient-to-r from-indigo-500 to-purple-600 rounded-xl flex items-center justify-center text-2xl mb-6">
+                    ⚡
+                </div>
+                <h3 class="text-2xl font-bold mb-4">Lightning Fast</h3>
+                <p class="text-white/70 leading-relaxed">
+                    Experience blazing-fast performance with our optimized infrastructure built for speed and reliability.
+                </p>
+            </div>
+            
+            <div class="bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl p-8 hover:-translate-y-2 hover:border-indigo-500/50 hover:shadow-xl hover:shadow-indigo-500/30 transition-all cursor-pointer">
+                <div class="w-16 h-16 bg-gradient-to-r from-indigo-500 to-purple-600 rounded-xl flex items-center justify-center text-2xl mb-6">
+                    🔒
+                </div>
+                <h3 class="text-2xl font-bold mb-4">Enterprise Security</h3>
+                <p class="text-white/70 leading-relaxed">
+                    Bank-level encryption and compliance with industry standards keeps your data safe and secure.
+                </p>
+            </div>
+            
+            <div class="bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl p-8 hover:-translate-y-2 hover:border-indigo-500/50 hover:shadow-xl hover:shadow-indigo-500/30 transition-all cursor-pointer">
+                <div class="w-16 h-16 bg-gradient-to-r from-indigo-500 to-purple-600 rounded-xl flex items-center justify-center text-2xl mb-6">
+                    🤝
+                </div>
+                <h3 class="text-2xl font-bold mb-4">Team Collaboration</h3>
+                <p class="text-white/70 leading-relaxed">
+                    Work together seamlessly with real-time collaboration tools and integrated communication.
+                </p>
+            </div>
+            
+            <div class="bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl p-8 hover:-translate-y-2 hover:border-indigo-500/50 hover:shadow-xl hover:shadow-indigo-500/30 transition-all cursor-pointer">
+                <div class="w-16 h-16 bg-gradient-to-r from-indigo-500 to-purple-600 rounded-xl flex items-center justify-center text-2xl mb-6">
+                    📊
+                </div>
+                <h3 class="text-2xl font-bold mb-4">Advanced Analytics</h3>
+                <p class="text-white/70 leading-relaxed">
+                    Get deep insights into your workflows with powerful analytics and customizable dashboards.
+                </p>
+            </div>
+            
+            <div class="bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl p-8 hover:-translate-y-2 hover:border-indigo-500/50 hover:shadow-xl hover:shadow-indigo-500/30 transition-all cursor-pointer">
+                <div class="w-16 h-16 bg-gradient-to-r from-indigo-500 to-purple-600 rounded-xl flex items-center justify-center text-2xl mb-6">
+                    🔄
+                </div>
+                <h3 class="text-2xl font-bold mb-4">Smart Automation</h3>
+                <p class="text-white/70 leading-relaxed">
+                    Automate repetitive tasks and focus on what matters with intelligent workflow automation.
+                </p>
+            </div>
+            
+            <div class="bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl p-8 hover:-translate-y-2 hover:border-indigo-500/50 hover:shadow-xl hover:shadow-indigo-500/30 transition-all cursor-pointer">
+                <div class="w-16 h-16 bg-gradient-to-r from-indigo-500 to-purple-600 rounded-xl flex items-center justify-center text-2xl mb-6">
+                    🌐
+                </div>
+                <h3 class="text-2xl font-bold mb-4">Global Access</h3>
+                <p class="text-white/70 leading-relaxed">
+                    Access your workspace from anywhere with our cloud-based platform and mobile apps.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-20 px-6 lg:px-20 text-center bg-white/[0.02]">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-12 max-w-5xl mx-auto">
+            <div>
+                <h2 class="text-5xl font-bold bg-gradient-to-r from-indigo-500 to-purple-600 bg-clip-text text-transparent mb-2">
+                    50K+
+                </h2>
+                <p class="text-white/70 text-lg">Active Users</p>
+            </div>
+            <div>
+                <h2 class="text-5xl font-bold bg-gradient-to-r from-indigo-500 to-purple-600 bg-clip-text text-transparent mb-2">
+                    99.9%
+                </h2>
+                <p class="text-white/70 text-lg">Uptime</p>
+            </div>
+            <div>
+                <h2 class="text-5xl font-bold bg-gradient-to-r from-indigo-500 to-purple-600 bg-clip-text text-transparent mb-2">
+                    4.9/5
+                </h2>
+                <p class="text-white/70 text-lg">User Rating</p>
+            </div>
+            <div>
+                <h2 class="text-5xl font-bold bg-gradient-to-r from-indigo-500 to-purple-600 bg-clip-text text-transparent mb-2">
+                    150+
+                </h2>
+                <p class="text-white/70 text-lg">Countries</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 px-6 lg:px-20 text-center bg-gradient-to-r from-indigo-500/10 to-purple-600/10 border-t border-b border-white/10">
+        <h2 class="text-4xl lg:text-5xl font-bold mb-4">
+            Ready to Transform Your Workflow?
+        </h2>
+        <p class="text-xl text-white/70 mb-8">
+            Join thousands of teams already using FlowSync to work smarter.
+        </p>
+        <a href="#" class="inline-block px-10 py-4 text-lg rounded-lg bg-gradient-to-r from-indigo-500 to-purple-600 hover:-translate-y-0.5 hover:shadow-xl hover:shadow-indigo-500/60 transition-all font-semibold">
+            Start Your Free Trial
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6 lg:px-20 text-center text-white/50 border-t border-white/10">
+        <p>&copy; 2024 FlowSync. All rights reserved.</p>
+    </footer>
+</body>
+</html>
